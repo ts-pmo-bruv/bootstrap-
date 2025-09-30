@@ -1,0 +1,12 @@
+/* Fondo gris oscuro y texto blanco para todo el body */
+body {
+  background-color: #2e2e2e; /* gris oscuro */
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* Fuente distinta para los títulos (h1, h2, h3, h4, h5, h6) */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
